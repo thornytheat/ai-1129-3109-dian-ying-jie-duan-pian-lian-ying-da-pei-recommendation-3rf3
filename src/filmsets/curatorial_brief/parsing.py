@@ -7,6 +7,7 @@ from .contracts import Span
 TOKENS = re.compile(r'[\u3400-\u9fff]|(?:(?![\u3400-\u9fff])[^\W\d_])+|\d+', flags=re.UNICODE)
 CJK = re.compile(r'[\u3400-\u9fff]')
 MAX_TEXT = 640
+MAX_SEEN = 200
 
 
 def fragments(text):
@@ -52,3 +53,32 @@ def typed(value, kind):
         if all(isinstance(tag,str) and 0<len(tag.strip())<=80 for tag in value):
             return tuple(dict.fromkeys(unicodedata.normalize('NFKC',tag).strip() for tag in value))
     raise ValueError({'text':'应为非空文本','int':'应为非负整数','bool':'应为布尔值','tags':'应为短文本列表'}[kind])
+
+
+def identifier(value):
+    return isinstance(value,str) and 0<len(value.strip()) and len(value)<=64 and value==value.strip()
+
+
+PROGRESS_FIELDS=('seen','watched','viewed','exclude')
+
+
+def declared_progress(form):
+    return [name for name in PROGRESS_FIELDS if name in form]
+
+
+def progress(form, issues):
+    """看片进度：按短片标识登记已看内容，换过版本也不应再回榜。"""
+    supplied=declared_progress(form)
+    if not supplied:
+        return frozenset()
+    watched=set()
+    for name in supplied:
+        values=form[name]
+        if not isinstance(values,list) or len(values)>MAX_SEEN:
+            issues[name]=f'已看记录应为标识列表（至多 {MAX_SEEN} 项）'
+            continue
+        if not all(identifier(value) for value in values):
+            issues[name]='已看记录含无效标识'
+            continue
+        watched.update(values)
+    return frozenset(watched)

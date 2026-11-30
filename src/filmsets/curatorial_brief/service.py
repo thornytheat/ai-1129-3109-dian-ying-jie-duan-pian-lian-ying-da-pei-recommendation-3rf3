@@ -1,5 +1,5 @@
 from .contracts import RequestError,ProgramBrief
-from .parsing import tokenize,typed,instant,fragments,MAX_TEXT
+from .parsing import tokenize,typed,instant,fragments,progress,MAX_TEXT
 
 FIELD_RULES={'motifs': ('tags', '主题'),
  'existing': ('tags', '已排片型'),
@@ -61,15 +61,17 @@ def parse(form):
     words=attempt(limit_search_phrase,form.get('text',''),'text',issues)
     captured=attempt(instant,form.get('as_of'),'as_of',issues)
     values=verify_attributes(form.get('criteria'),issues)
+    watched=progress(form,issues)
     if issues:
         raise RequestError(issues)
     verify_business_fields(values)
-    return ProgramBrief(words,captured,values,tokenize(words),sizes)
+    return ProgramBrief(words,captured,values,tokenize(words),sizes,watched)
 
 
 def describe_request(packet):
     spans=({'term':t.term,'offset':[t.start,t.end],'excerpt':packet.text[t.start:t.end]} for t in packet.terms)
-    return {'text':packet.text,'criteria':packet.curatorial_brief,'top_k':packet.top_k,'as_of':packet.as_of.isoformat(),'terms':list(spans)}
+    return {'text':packet.text,'criteria':packet.curatorial_brief,'top_k':packet.top_k,'as_of':packet.as_of.isoformat(),
+            'seen':sorted(packet.seen),'terms':list(spans)}
 
 def verify_business_fields(business):
     invalid={}

@@ -16,6 +16,15 @@
 | `max_cert` | 年龄级别 | `int` |
 | `captions` | 必须有字幕 | `bool` |
 
+`text`、`as_of`、`criteria` 之外，请求根部可带 `seen`（或 `watched`/`viewed`/`exclude`）登记看片进度：短片标识列表，至多 200 项。已看片按标识排除，同一部片即使更换版本也不再入榜；这类候选进入 `withheld`，不占续页名单。
+
+## 续页与看片进度
+
+- 沿原榜翻页：未登记进度时顺序与首屏一致，`top_k` 截位后的余项进入 `alternatives`。
+- 登记进度后，未看余项按主题互补排序：命中策展主题多、能带来尚未排过的片型的候选更靠前；旧榜原有次序仍然参与，并在续页位置有限时决定取舍。响应中的 `continuation_rank`、`baseline_rank`、`theme_rank` 记录这一取舍。
+- 撤权是生效即时的：迟到撤权记录使某片在 `as_of` 后失效，该片即使未被看过也直接从续页撤下；已下架不退回旧版。
+- 放映资料与看片进度不变时，续页名单和顺序可重复，重试结果一致（`festival_program_id` 把进度纳入身份）。
+
 ## 台账与有效版本
 
 `sample_data/短片场地授权片单.json` 中的记录包含 `id`、`revision`、`published_at`、`effective_from`、`effective_to`、`status`、`title`、`index_text`、`group` 和 `facts`。业务事实字段为 `motifs`、`tone`、`rights`、`format`、`duration`、`cert`、`captioned`、`premiere`、`changes`。

@@ -24,8 +24,10 @@ class Selection:
     ordered: tuple[FilmPick,...]
     alternatives: tuple[FilmPick,...]
     additional: dict[str,Any]
+    withheld: tuple[FilmPick,...] = ()
 
     def as_receipt(self):
         return {'results':[row.as_receipt(i) for i,row in enumerate(self.ordered,1)],
                 'alternatives':[row.as_receipt(i) for i,row in enumerate(self.alternatives,len(self.ordered)+1)],
+                'withheld':[row.as_receipt(0) for row in self.withheld],
                 'decision':self.additional}

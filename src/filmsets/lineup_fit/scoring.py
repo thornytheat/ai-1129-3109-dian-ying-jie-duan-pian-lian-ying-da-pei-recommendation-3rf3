@@ -4,7 +4,9 @@ from math import exp
 def utility(film,request,context):
     shortfall=request['minutes']-context['schedule_minutes']
     fill=exp(-abs(shortfall-2)/12)
-    return .40*context['affinity']+.26*context['novel_tone']+.23*fill+.11*film['premiere'], {'remaining':shortfall,'program_tone':film['tone']}
+    complementary = bool(context.get('novel_tone', False))
+    return (.40*context['affinity']+.26*context['novel_tone']+.23*fill+.11*film['premiere'],
+            {'remaining':shortfall,'program_tone':film['tone'],'tone_complementary':complementary})
 
 
 def postprocess(ranked, request):

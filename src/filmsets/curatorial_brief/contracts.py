@@ -20,6 +20,7 @@ class ProgramBrief:
     curatorial_brief: dict[str, Any]
     terms: tuple[Span, ...]
     top_k: int
+    seen: frozenset[str] = frozenset()
 
     @property
     def distinct_terms(self) -> frozenset[str]:

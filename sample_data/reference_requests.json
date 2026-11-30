@@ -1,0 +1,83 @@
+[
+  {
+    "key": "primary",
+    "label": "沿河城镇短片单元",
+    "judgments": {
+      "F-5": 3,
+      "F-1": 2,
+      "F-8": 1
+    },
+    "request": {
+      "text": "河流 城镇 船厂",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "motifs": [
+          "河岸",
+          "城市"
+        ],
+        "existing": [
+          "纪实"
+        ],
+        "country": "CN",
+        "projection": [
+          "DCP",
+          "MP4"
+        ],
+        "minutes": 31,
+        "max_cert": 12,
+        "captions": true
+      }
+    }
+  },
+  {
+    "key": "secondary",
+    "label": "社区移动放映",
+    "judgments": {
+      "F-8": 3
+    },
+    "request": {
+      "text": "河流 城市",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "motifs": [
+          "河岸"
+        ],
+        "existing": [
+          "剧情"
+        ],
+        "country": "CN",
+        "projection": [
+          "MP4"
+        ],
+        "minutes": 21,
+        "max_cert": 8,
+        "captions": true
+      }
+    }
+  },
+  {
+    "key": "exception",
+    "label": "缺乏授权",
+    "judgments": {},
+    "request": {
+      "text": "河流",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "motifs": [
+          "河岸"
+        ],
+        "existing": [],
+        "country": "FR",
+        "projection": [
+          "DCP"
+        ],
+        "minutes": 24,
+        "max_cert": 16,
+        "captions": true
+      }
+    }
+  }
+]

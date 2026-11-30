@@ -1,0 +1,374 @@
+[
+  {
+    "id": "F-1",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "夜渡旧航道",
+    "index_text": "河流 船厂 河岸 纪实",
+    "group": "悬岸工作室",
+    "facts": {
+      "motifs": [
+        "河岸",
+        "城市"
+      ],
+      "tone": "纪实",
+      "rights": [
+        "CN"
+      ],
+      "format": "DCP",
+      "duration": 24,
+      "cert": 10,
+      "captioned": true,
+      "premiere": false,
+      "changes": 1
+    }
+  },
+  {
+    "id": "F-5",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "船灯的回程",
+    "index_text": "河流 船厂 城镇",
+    "group": "远尾影像",
+    "facts": {
+      "motifs": [
+        "河岸",
+        "城市"
+      ],
+      "tone": "剧情",
+      "rights": [
+        "CN",
+        "HK"
+      ],
+      "format": "DCP",
+      "duration": 27,
+      "cert": 8,
+      "captioned": true,
+      "premiere": true,
+      "changes": 1
+    }
+  },
+  {
+    "id": "F-8",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "河风合奏",
+    "index_text": "河流 河岸 音乐",
+    "group": "湿岸工作室",
+    "facts": {
+      "motifs": [
+        "河岸",
+        "民谣"
+      ],
+      "tone": "音乐",
+      "rights": [
+        "CN"
+      ],
+      "format": "MP4",
+      "duration": 16,
+      "cert": 6,
+      "captioned": true,
+      "premiere": false,
+      "changes": 0
+    }
+  },
+  {
+    "id": "F-2",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "山前码头",
+    "index_text": "河流 船厂 河岸",
+    "group": "远尾影像",
+    "facts": {
+      "motifs": [
+        "河岸"
+      ],
+      "tone": "动画",
+      "rights": [
+        "HK"
+      ],
+      "format": "DCP",
+      "duration": 23,
+      "cert": 6,
+      "captioned": true,
+      "premiere": true,
+      "changes": 1
+    }
+  },
+  {
+    "id": "F-3",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "下游的一公里",
+    "index_text": "船厂 河流 城镇",
+    "group": "支流厂牌",
+    "facts": {
+      "motifs": [
+        "河岸",
+        "城市"
+      ],
+      "tone": "纪实",
+      "rights": [
+        "CN"
+      ],
+      "format": "MP4",
+      "duration": 40,
+      "cert": 8,
+      "captioned": true,
+      "premiere": true,
+      "changes": 2
+    }
+  },
+  {
+    "id": "F-6",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "城市回声全季",
+    "index_text": "城市 城镇",
+    "group": "清丘制片",
+    "facts": {
+      "motifs": [
+        "城市"
+      ],
+      "tone": "实验",
+      "rights": [
+        "CN"
+      ],
+      "format": "DCP",
+      "duration": 17,
+      "cert": 16,
+      "captioned": true,
+      "premiere": false,
+      "changes": 0
+    }
+  },
+  {
+    "id": "F-7",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "潮后取景",
+    "index_text": "河流 河岸",
+    "group": "湿岸工作室",
+    "facts": {
+      "motifs": [
+        "河岸"
+      ],
+      "tone": "剧情",
+      "rights": [
+        "CN"
+      ],
+      "format": "DCP",
+      "duration": 24,
+      "cert": 8,
+      "captioned": false,
+      "premiere": false,
+      "changes": 1
+    }
+  },
+  {
+    "id": "F-9",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "西斜纯动画",
+    "index_text": "黄昏 城镇",
+    "group": "悬岸工作室",
+    "facts": {
+      "motifs": [
+        "流行音乐"
+      ],
+      "tone": "动画",
+      "rights": [
+        "CN"
+      ],
+      "format": "ProRes",
+      "duration": 22,
+      "cert": 6,
+      "captioned": true,
+      "premiere": false,
+      "changes": 0
+    }
+  },
+  {
+    "id": "F-1",
+    "revision": 2,
+    "published_at": "2026-11-29T13:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "夜渡旧航道 · 午后修订",
+    "index_text": "河流 船厂 河岸 纪实",
+    "group": "悬岸工作室",
+    "facts": {
+      "motifs": [
+        "河岸",
+        "城市"
+      ],
+      "tone": "纪实",
+      "rights": [
+        "CN"
+      ],
+      "format": "DCP",
+      "duration": 24,
+      "cert": 10,
+      "captioned": true,
+      "premiere": false,
+      "changes": 1
+    },
+    "future_fixture": true
+  },
+  {
+    "id": "F-1-REVIEW",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "夜渡旧航道",
+    "index_text": "河流 船厂 河岸 纪实",
+    "group": "悬岸工作室",
+    "facts": {
+      "motifs": null,
+      "tone": "纪实",
+      "rights": [
+        "CN"
+      ],
+      "format": "DCP",
+      "duration": 24,
+      "cert": 10,
+      "captioned": true,
+      "premiere": false,
+      "changes": 1
+    }
+  },
+  {
+    "id": "F-1-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "夜渡旧航道",
+    "index_text": "河流 船厂 河岸 纪实",
+    "group": "悬岸工作室",
+    "facts": {
+      "motifs": [
+        "河岸",
+        "城市"
+      ],
+      "tone": "纪实",
+      "rights": [
+        "CN"
+      ],
+      "format": "DCP",
+      "duration": 24,
+      "cert": 10,
+      "captioned": true,
+      "premiere": false,
+      "changes": 1
+    }
+  },
+  {
+    "id": "F-1-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "夜渡旧航道 · 冲突回执",
+    "index_text": "河流 船厂 河岸 纪实",
+    "group": "悬岸工作室",
+    "facts": {
+      "motifs": [
+        "河岸",
+        "城市"
+      ],
+      "tone": "纪实",
+      "rights": [
+        "CN"
+      ],
+      "format": "DCP",
+      "duration": 24,
+      "cert": 10,
+      "captioned": true,
+      "premiere": false,
+      "changes": 1
+    }
+  },
+  {
+    "id": "F-1",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "夜渡旧航道",
+    "index_text": "河流 船厂 河岸 纪实",
+    "group": "悬岸工作室",
+    "facts": {
+      "motifs": [
+        "河岸",
+        "城市"
+      ],
+      "tone": "纪实",
+      "rights": [
+        "CN"
+      ],
+      "format": "DCP",
+      "duration": 24,
+      "cert": 10,
+      "captioned": true,
+      "premiere": false,
+      "changes": 1
+    }
+  },
+  {
+    "id": "F-9",
+    "revision": 1,
+    "published_at": "2026-10-21T09:00:00+08:00",
+    "effective_from": "2026-10-21T09:00:00+08:00",
+    "effective_to": "2026-11-20T08:00:00+08:00",
+    "status": "live",
+    "title": "西斜纯动画 · 初次登记",
+    "index_text": "黄昏 城镇",
+    "group": "悬岸工作室",
+    "facts": {
+      "motifs": [
+        "流行音乐"
+      ],
+      "tone": "动画",
+      "rights": [
+        "CN"
+      ],
+      "format": "ProRes",
+      "duration": 22,
+      "cert": 6,
+      "captioned": true,
+      "premiere": false,
+      "changes": 0
+    }
+  }
+]
